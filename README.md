@@ -1,19 +1,6 @@
-# test-acp
+# test-gap
 
-ACP test plugin for smoke testing with [Beeceptor Echo API](https://echo.free.beeceptor.com).
-
-## Installation
-
-```bash
-acp install mikekelly/test-acp
-```
-
-## Configuration
-
-```bash
-acp set mikekelly/test-acp:apiKey
-acp set mikekelly/test-acp:clientId
-```
+GAP test plugin for smoke testing with [Beeceptor Echo API](https://echo.free.beeceptor.com).
 
 ## Hosts
 

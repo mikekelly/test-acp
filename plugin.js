@@ -1,5 +1,5 @@
 export default {
-  name: "test-acp",
+  name: "test-gap",
   match: ["echo.free.beeceptor.com"],
 
   credentialSchema: {
